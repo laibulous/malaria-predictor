@@ -76,7 +76,7 @@ This approach is commonly used in early-stage health-tech and AI projects.
 * **Laiba Nadeem** — Software Engineering Student
   *AI Logic, System Design, Streamlit Dashboard*
 
-* **[Areeba Nadeem]** — Medical Domain Expert
+* **Areeba Nadeem** — Medical Domain Expert
   *Clinical validation, epidemiological insights, feature relevance*
 
 ---
@@ -113,5 +113,6 @@ Built as part of an AI-in-healthcare learning journey and presented at **AIEF �
 ---
 
 If you find this project interesting, feel free to ⭐ the repo or explore the live demo!
+
 
 
